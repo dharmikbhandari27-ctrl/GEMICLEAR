@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-[#08080d] text-white font-sans antialiased;
+  background-image: radial-gradient(ellipse 80% 420px at 50% 0, rgba(99, 72, 230, 0.28), transparent);
+  background-repeat: no-repeat;
+}
+
+section {
+  @apply mx-auto max-w-5xl px-4 py-12;
+  scroll-margin-top: 1rem;
+}
+
+h2 {
+  @apply text-2xl font-semibold mb-5;
+}
+
+@layer components {
+  .btn {
+    @apply min-h-[44px] rounded-xl border border-white/15 px-4 text-sm transition hover:bg-white/10 disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-violet-400;
+  }
+  .btn-main {
+    @apply min-h-[44px] rounded-xl bg-gradient-to-r from-violet-600 to-blue-600 px-4 text-sm font-semibold transition hover:brightness-110 disabled:opacity-40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-violet-400;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-xs font-medium;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
